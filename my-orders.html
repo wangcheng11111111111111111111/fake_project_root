@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的订单</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-md fixed top-0 left-0 right-0 z-10">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            <a href="./my.html" class="mr-4">
+                <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </a>
+            <h1 class="text-lg font-bold">我的订单</h1>
+        </div>
+    </header>
+
+    <!-- 页面内容主体 -->
+    <main class="pt-20 pb-20">
+        <div class="container mx-auto px-4">
+            <!-- 订单列表 -->
+            <div id="orders-container" class="space-y-4">
+                <!-- 订单将通过JS动态生成 -->
+            </div>
+
+            <!-- 空订单状态 -->
+            <div id="empty-orders" class="hidden text-center py-12">
+                <svg class="w-24 h-24 mx-auto text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                </svg>
+                <h3 class="text-xl font-bold mt-4">暂无订单</h3>
+                <p class="text-gray-600 mt-2">快去下单吧</p>
+                <a href="./index.html" class="mt-4 inline-block bg-orange-500 text-white py-2 px-6 rounded-lg">去首页</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/common.js"></script>
+    <script src="./js/my-orders.js"></script>
+</body>
+</html>

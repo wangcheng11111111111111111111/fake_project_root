@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-md fixed top-0 left-0 right-0 z-10">
+        <div class="container mx-auto px-4 py-3 flex items-center">
+            <a href="./index.html" class="mr-4">
+                <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </a>
+            <h1 class="text-lg font-bold">购物车</h1>
+        </div>
+    </header>
+
+    <!-- 页面内容主体 -->
+    <main class="pt-20 pb-32">
+        <div class="container mx-auto px-4">
+            <!-- 购物车列表 -->
+            <div id="cart-items" class="space-y-4">
+                <!-- 购物车商品将通过JS动态生成 -->
+            </div>
+
+            <!-- 空购物车状态 -->
+            <div id="empty-cart" class="hidden text-center py-12">
+                <svg class="w-24 h-24 mx-auto text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                </svg>
+                <h3 class="text-xl font-bold mt-4">购物车为空</h3>
+                <p class="text-gray-600 mt-2">快去添加美食吧</p>
+                <a href="./index.html" class="mt-4 inline-block bg-orange-500 text-white py-2 px-6 rounded-lg">去首页</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- 底部操作栏 -->
+    <div id="cart-actions" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 hidden">
+        <div class="container mx-auto px-4 flex items-center justify-between">
+            <div>
+                <p class="font-bold">合计: ¥<span id="total-price">0.00</span></p>
+                <p class="text-sm text-gray-500">满30减5</p>
+            </div>
+            <div class="flex space-x-2">
+                <button id="clear-cart" class="bg-gray-200 text-gray-700 py-2 px-4 rounded-lg">清空购物车</button>
+                <button id="checkout" class="bg-orange-500 text-white py-2 px-6 rounded-lg">去结算</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/common.js"></script>
+    <script src="./js/cart.js"></script>
+</body>
+</html>
